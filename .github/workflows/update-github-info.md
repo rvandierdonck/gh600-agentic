@@ -3,7 +3,7 @@ name: update-github-info
 description: Propose practical GitHub information updates for Mona's review.
 intent: Keep Mona's GitHub information current with useful, sourced updates.
 on:
-  schedule: daily
+  # schedule: daily
   workflow_dispatch:
 permissions:
   contents: read
